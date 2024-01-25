@@ -1,0 +1,27 @@
+C# on C-kielten perheeseen kuuluva käännettävä ohjelmointikieli. Se on rakennettu alunperin Microsoftin ekosysteemiä ajatellen. Alkuperäisenä ajatuksena on ollu luoda perus C-kieltä joustavampi, mutta C++-kieltä yksinkertaisempi ohjelmointikieli kaupallishallinnollisten sovellusten rakentamiseen. Nykyisin kielellä voi tehdä myös pelejä.
+
+Kielellä voi luoda konsolisovelluksia (console application) ja graafisisen käyttöliittymän omaavia ohjelmia. Windows-ekosysteemissä käytetään kahta eri työvälinettä Windows Forms perinteisiin toimistosovelluksiin Windows-alustalle ja Windows Presentation Foundation (WPF).
+
+C# on oliokieli (Object Oriented Programming, OOP). Siinä kaikki ohjelmointi tehdään luokkien (class) avulla. Ne ovat myöhemmin muodostettavien olioiden malleja. Olioilla on ominaisuuksia (property) ja metodeja (method). Esim. voimme määritellä luokan ihmiselle ja määritellä, että hänellä on ominaisuuksia, kuten:
+
+* ikä
+* pituus
+* paino
+* silmien väri
+
+Terminologisesti luokassa ominaisuuksia kutsutaan kentiksi (field) ja vasta luokasta johdetussa (instantiated) oliossa niitä kutsutaan ominaisuuksiksi. Luokaan voidaan myös määritellä funktioita, joita olio-ohjelmoinnissa kutsutaan metodeiksi (method). Metodien avulla olio tekee jotain: suorittaa laskutoimituksen, tallentaa tietoja tiedostoon tms.
+
+Kun luokkaan tai ylipäänsä C#-ohjelmaan määritellään ominaisuuksia ne ovat muuttujia (variable). Käännettävissä ohjelmointikielissä muuttujien tietotyyppi on määriteltävä (type definition) ennen kuin muuttujalle annetaan arvo. Useimmissa tulkkikielissä tyyppi määräytyy silloin, kun muuttujalle annetaan arvo (set value).
+
+## Yksinkertaiset tietotyypit
+
+Englanti 🌎 | Suomi 🇫🇮  | Käyttötarkoitus ⬇️
+-- | -- | --
+int | kokonaisluku 32 bittiä, mukana etumerkki | Numerot ilman desimaaliosaa, esim. 5,
+long | kokonaisluku 64 bittiä, mukana etumerkki | 894558945748762689234
+char | kirjain | Yksittäinen merkki, esim. "k", huomaa kirjoitusasun lainausmerkit
+string | merkkijono | Useammasta kirjaimesta koostuva teksti, esim. "Mika" voidaan myös käyttää puolilainausmerkkejä tarvittaessa, esim 'Mika "Kyylä" Vainio' suositeltavaa on kuitenkin käyttää täysiä lainausmerkkejä "Mika's favourite language is Python"
+bool | totuusarvo | Boolen algebran totuusarvot true (tosi) ja false (epätosi)
+decimal | desimaaliluku | suuri numeerinen tarkkuus max 29 numeroa
+float | perustarkkuuden liukuluku | tarkkuus max 9 numeroa
+double | kaksoistarkkuuden liukuluku | tarkkuus max 17 numeroa
